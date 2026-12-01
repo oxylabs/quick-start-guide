@@ -6,9 +6,7 @@ With [Web Scraper API](https://oxylabs.io/products/scraper-api/web), you can eas
 
 This Python guide will focus on scraping **Amazon** using the `amazon` source. The API also comes with dedicated sources for scraping **Walmart**, **Etsy**, **Best Buy**, and **Target**, as well as a `universal` source for **other e-commerce sites**. For more programming languages and more complex examples, visit our [documentation](https://developers.oxylabs.io/scraper-apis/web-scraper-api). 
 
-Register on the Oxylabs [dashboard](https://dashboard.oxylabs.io/en/) and navigate to Web Scraper API. Next, you'll be guided to create your API user credentials for authentication. Make sure to save these credentials in a secure place.
-
-To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+You can get a **free API trial** by registering on the Oxylabs [dashboard](https://dashboard.oxylabs.io/en/), navigating to Web Scraper API, and selecting "Start free trial". Next, you'll be guided to create your API user credentials for authentication. Make sure to save these credentials in a secure place.
 
 ## How to set up the API?
 
