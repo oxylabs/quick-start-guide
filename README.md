@@ -10,13 +10,13 @@
 
 > **Before you start:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. These guides are kept for customers who already use it. If you are new to Oxylabs, start with [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877) and its [quick start guide](https://developers.oxylabs.io/get-started/quick-start-web-api?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877) instead.
 
-# Introduction
+## Introduction
 
 - [Search Engines](./Guides/Search%20Engines.md)
 - [E-Commerce Websites](./Guides/E-Commerce%20Websites.md)
 - [Other Websites](./Guides/Other%20Websites.md)
 
-These quick start guides for Oxylabs' [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877) will show how to get the most out of it and help you decide whether this scraping solution serves your business’s needs. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+These quick start guides for Oxylabs' [Web Scraper API](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877) will show how to get the most out of it and help you decide whether this scraping solution serves your business’s needs. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 Each guide will walk you through setting up the API from scratch. Configuring it with a website of your choice will give you a good grasp of the data quality, ease of integration, and whether this product is right for you. We'll show you basic code samples using Python, but you can also find more programming languages and more complex examples in our [documentation](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877).
 
@@ -62,7 +62,7 @@ Alternatively, you may want to use our intuitive web-based interface to test the
 - **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
 - **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
 - **Try before you write code:** the Playground and OxyCopilot generate working payloads from the dashboard.
-- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877).
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877).
 - **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
 ## FAQ
@@ -98,7 +98,7 @@ your code.
 ## Learn more
 
 - [Web Scraper API documentation](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877)
-- [Web Scraper API pricing](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877)
+- [Web Scraper API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877)
 - [All Oxylabs integrations](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=quick-start-guide&groupid=877)
 
 Related repositories: [Python SDK](https://github.com/oxylabs/oxylabs-sdk-python), [Go SDK](https://github.com/oxylabs/oxylabs-sdk-go), [Scheduler](https://github.com/oxylabs/Oxylabs-Web-Scraper-API-Scheduler), [Web API](https://github.com/oxylabs/web-api)
